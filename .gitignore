@@ -1,0 +1,108 @@
+# Build Output
+/dist
+/build
+/.tsbuildinfo
+
+# Dependencies
+/node_modules
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.FusionCast
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+
+# IDE - JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+.c9/
+*.launch
+.settings/
+
+# IDE - Eclipse
+.project
+.classpath
+
+# IDE - Sublime
+*.sublime-workspace
+*.sublime-project
+
+# Testing
+/coverage
+/.nyc_output
+.jest-cache/
+
+# ESLint
+.eslintcache
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary Files
+.temp/
+.tmp/
+tmp/
+
+# Cache Directories
+.cache/
+.npm/
+.yarn/cache/
+.pnpm-store/
+
+# Runtime Data
+pids/
+*.pid
+*.seed
+*.seed.*
+*.pid.lock
+
+# Node Inspector
+.inspector-*/
+
+# Diagnostic Reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+report.*.json
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Optional npm Cache Directory
+.npm/
+
+# Optional REPL History
+.node_repl_history
+
+# Parcel Related
+dist/
+.cache/
